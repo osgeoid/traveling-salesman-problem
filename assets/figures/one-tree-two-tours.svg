@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 764 260" width="764" height="260" font-family="Verdana, DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="10" y="8" width="240" height="244" rx="12" fill="#F6F8F8"/>
+<polyline points="130,128 62,68" fill="none" stroke="#3E9A4B" stroke-width="5" />
+<polyline points="130,128 56,184" fill="none" stroke="#3E9A4B" stroke-width="5" />
+<polyline points="130,128 206,92" fill="none" stroke="#3E9A4B" stroke-width="5" />
+<polyline points="206,92 160,38" fill="none" stroke="#3E9A4B" stroke-width="5" />
+<polyline points="206,92 216,188" fill="none" stroke="#3E9A4B" stroke-width="5" />
+<circle cx="130" cy="128" r="13" fill="#3E9A4B" stroke="white" stroke-width="2"/>
+<circle cx="62" cy="68" r="13" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="56" cy="184" r="13" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="206" cy="92" r="13" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="216" cy="188" r="13" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="160" cy="38" r="13" fill="#003A40" stroke="white" stroke-width="2"/>
+<rect x="262" y="8" width="240" height="244" rx="12" fill="#F6F8F8"/>
+<polyline points="382,128 314,68" fill="none" stroke="#DDE3E4" stroke-width="5" />
+<polyline points="382,128 308,184" fill="none" stroke="#DDE3E4" stroke-width="5" />
+<polyline points="382,128 458,92" fill="none" stroke="#DDE3E4" stroke-width="5" />
+<polyline points="458,92 412,38" fill="none" stroke="#DDE3E4" stroke-width="5" />
+<polyline points="458,92 468,188" fill="none" stroke="#DDE3E4" stroke-width="5" />
+<polyline points="382,128 314,68" fill="none" stroke="#C98A1B" stroke-width="3" /><polyline points="343.24,93.8 351.558,101.139" fill="none" stroke="#C98A1B" stroke-width="3" /><polygon points="342.6,93.2 356.5,95.6 346.6,106.7" fill="#C98A1B"/>
+<polyline points="314,68 308,184" fill="none" stroke="#C98A1B" stroke-width="3" /><polyline points="310.58,134.12 311.14,123.296" fill="none" stroke="#C98A1B" stroke-width="3" /><polygon points="310.5,135.3 303.7,122.9 318.6,123.7" fill="#C98A1B"/>
+<polyline points="308,184 458,92" fill="none" stroke="#C98A1B" stroke-width="3" /><polyline points="393.5,131.56 384.771,136.914" fill="none" stroke="#C98A1B" stroke-width="3" /><polygon points="395.0,130.6 388.7,143.3 380.9,130.6" fill="#C98A1B"/>
+<polyline points="458,92 412,38" fill="none" stroke="#C98A1B" stroke-width="3" /><polyline points="431.78,61.22 439.102,69.8149" fill="none" stroke="#C98A1B" stroke-width="3" /><polygon points="431.3,60.7 444.8,65.0 433.4,74.6" fill="#C98A1B"/>
+<polyline points="412,38 468,188" fill="none" stroke="#C98A1B" stroke-width="3" /><polyline points="443.92,123.5 440.283,113.758" fill="none" stroke="#C98A1B" stroke-width="3" /><polygon points="444.5,125.0 433.3,116.4 447.3,111.2" fill="#C98A1B"/>
+<polyline points="468,188 382,128" fill="none" stroke="#C98A1B" stroke-width="3" /><polyline points="418.98,153.8 427.962,160.066" fill="none" stroke="#C98A1B" stroke-width="3" /><polygon points="418.1,153.2 432.2,154.0 423.7,166.2" fill="#C98A1B"/>
+<polyline points="282,236 482,236" fill="none" stroke="#DDE3E4" stroke-width="8" />
+<polyline points="282,236 482,236" fill="none" stroke="#C98A1B" stroke-width="8" />
+<circle cx="382" cy="128" r="13" fill="#3E9A4B" stroke="white" stroke-width="2"/><text x="382" y="132.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="314" cy="68" r="13" fill="#003A40" stroke="white" stroke-width="2"/><text x="314" y="72.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">2</text>
+<circle cx="308" cy="184" r="13" fill="#003A40" stroke="white" stroke-width="2"/><text x="308" y="188.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="458" cy="92" r="13" fill="#003A40" stroke="white" stroke-width="2"/><text x="458" y="96.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">4</text>
+<circle cx="468" cy="188" r="13" fill="#003A40" stroke="white" stroke-width="2"/><text x="468" y="192.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">6</text>
+<circle cx="412" cy="38" r="13" fill="#003A40" stroke="white" stroke-width="2"/><text x="412" y="42.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">5</text>
+<rect x="514" y="8" width="240" height="244" rx="12" fill="#F6F8F8"/>
+<polyline points="634,128 566,68" fill="none" stroke="#DDE3E4" stroke-width="5" />
+<polyline points="634,128 560,184" fill="none" stroke="#DDE3E4" stroke-width="5" />
+<polyline points="634,128 710,92" fill="none" stroke="#DDE3E4" stroke-width="5" />
+<polyline points="710,92 664,38" fill="none" stroke="#DDE3E4" stroke-width="5" />
+<polyline points="710,92 720,188" fill="none" stroke="#DDE3E4" stroke-width="5" />
+<polyline points="634,128 710,92" fill="none" stroke="#27575C" stroke-width="3" /><polyline points="677.32,107.48 667.235,112.257" fill="none" stroke="#27575C" stroke-width="3" /><polygon points="678.1,107.1 670.4,119.0 664.1,105.5" fill="#27575C"/>
+<polyline points="710,92 720,188" fill="none" stroke="#27575C" stroke-width="3" /><polyline points="715.7,146.72 714.557,135.745" fill="none" stroke="#27575C" stroke-width="3" /><polygon points="715.8,147.7 707.2,136.5 722.0,135.0" fill="#27575C"/>
+<polyline points="720,188 664,38" fill="none" stroke="#27575C" stroke-width="3" /><polyline points="688.08,102.5 691.717,112.242" fill="none" stroke="#27575C" stroke-width="3" /><polygon points="687.5,101.0 698.7,109.6 684.7,114.8" fill="#27575C"/>
+<polyline points="664,38 566,68" fill="none" stroke="#27575C" stroke-width="3" /><polyline points="608.14,55.1 618.634,51.8874" fill="none" stroke="#27575C" stroke-width="3" /><polygon points="607.2,55.4 616.5,44.8 620.8,59.0" fill="#27575C"/>
+<polyline points="566,68 560,184" fill="none" stroke="#27575C" stroke-width="3" /><polyline points="562.58,134.12 563.14,123.296" fill="none" stroke="#27575C" stroke-width="3" /><polygon points="562.5,135.3 555.7,122.9 570.6,123.7" fill="#27575C"/>
+<polyline points="560,184 634,128" fill="none" stroke="#27575C" stroke-width="3" /><polyline points="602.18,152.08 593.351,158.761" fill="none" stroke="#27575C" stroke-width="3" /><polygon points="602.9,151.5 597.8,164.7 588.9,152.8" fill="#27575C"/>
+<polyline points="534,236 734,236" fill="none" stroke="#DDE3E4" stroke-width="8" />
+<polyline points="534,236 715.482,236" fill="none" stroke="#27575C" stroke-width="8" />
+<circle cx="634" cy="128" r="13" fill="#3E9A4B" stroke="white" stroke-width="2"/><text x="634" y="132.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">1</text>
+<circle cx="566" cy="68" r="13" fill="#003A40" stroke="white" stroke-width="2"/><text x="566" y="72.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">5</text>
+<circle cx="560" cy="184" r="13" fill="#003A40" stroke="white" stroke-width="2"/><text x="560" y="188.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">6</text>
+<circle cx="710" cy="92" r="13" fill="#003A40" stroke="white" stroke-width="2"/><text x="710" y="96.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">2</text>
+<circle cx="720" cy="188" r="13" fill="#003A40" stroke="white" stroke-width="2"/><text x="720" y="192.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">3</text>
+<circle cx="664" cy="38" r="13" fill="#003A40" stroke="white" stroke-width="2"/><text x="664" y="42.68" fill="white" font-size="13" font-weight="bold" text-anchor="middle">4</text>
+</svg>

@@ -1,0 +1,57 @@
+# The one file that describes the tutorial: its title and its chapters, in reading order.
+# tools/prepare.py reads it before every render and builds the navigation, the chapter tables on the
+# two home pages and a placeholder page for every chapter missing in one language.
+#
+# A chapter is en/<slug>.ipynb or en/<slug>.qmd, and the same in id/. It can exist in both languages or
+# in only one of them. Give a title in each language you have (or plan to have); a missing title falls
+# back to the other language.
+#
+# source: the language a chapter is written in first. The other version is its translation, and
+# tools/translations.py checks whether that translation is still up to date. Default: source-language.
+
+title:
+  en: "The Traveling Salesman Problem"
+  id: "Traveling Salesman Problem"
+
+source-language: en
+
+chapters:
+  - slug: 01-exact-in-sql
+    title:
+      en: "The best tour in one SQL query"
+      id: "Rute terbaik dalam satu kueri SQL"
+    summary:
+      en: "Try every loop through nine cafes in SQL, then find the exact best loop through fifteen with one recursive query."
+      id: "Mencoba semua putaran melalui sembilan kafe dengan SQL, lalu menemukan putaran terbaik eksak untuk lima belas kafe dengan satu kueri rekursif."
+
+  - slug: 02-roads-pgrouting
+    title:
+      en: "Real roads with pgRouting"
+      id: "Jalan sebenarnya dengan pgRouting"
+    summary:
+      en: "Build a street network from OpenStreetMap, compute road distances and times, and see why the direction of a loop matters."
+      id: "Membangun jaringan jalan dari OpenStreetMap, menghitung jarak dan waktu tempuh, dan melihat mengapa arah putaran berpengaruh."
+
+  - slug: 03-grass-network
+    title:
+      en: "The same roads in GRASS"
+      id: "Jalan yang sama di GRASS"
+    summary:
+      en: "Solve the same tour with vector topology: v.net and v.net.salesman, with one-way costs, from the command line and from Python."
+      id: "Menyelesaikan rute yang sama dengan topologi vektor: v.net dan v.net.salesman, dengan biaya jalan satu arah, dari baris perintah dan dari Python."
+
+  - slug: 04-scoreboard
+    title:
+      en: "How good is your tour?"
+      id: "Seberapa baik rute Anda?"
+    summary:
+      en: "Score every tour against the exact best one, on your fifteen cafes and on many random sets."
+      id: "Menilai setiap rute terhadap rute terbaik eksak, untuk lima belas kafe Anda dan untuk banyak kumpulan acak."
+
+  - slug: 05-puskesmas-day
+    title:
+      en: "Twenty puskesmas in one day?"
+      id: "Dua puluh puskesmas dalam sehari?"
+    summary:
+      en: "Plan a technician's round of twenty health centres, solve it exactly with HiGHS, and ask whether it fits in one working day."
+      id: "Merencanakan kunjungan teknisi ke dua puluh puskesmas, menyelesaikannya secara eksak dengan HiGHS, dan memeriksa apakah cukup dalam satu hari kerja."

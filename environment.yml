@@ -1,0 +1,24 @@
+# Python packages and GRASS for the chapters. Create the environment with:
+#   conda env create -f environment.yml        (or mamba / micromamba)
+# The versions noted below are the ones in the author's existing conda-forge environment on Windows 11
+# (checked 2026-12-04). A fresh environment created from this file has not been tested yet.
+# PostgreSQL, PostGIS and pgRouting are installed separately (Chapter 1).
+name: tsp
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11        # 3.14.10
+  - grass               # 8.5.0; on Windows its attribute tables do not work yet, see Chapter 3 (ledger L14)
+  - psycopg             # 3.3.9
+  - geopandas           # 1.2.0
+  - shapely             # 2.2.0
+  - pyproj              # 3.7.2
+  - numpy               # 2.5.4
+  - scipy               # 1.18.1
+  - pandas              # 3.1.1
+  - matplotlib          # 3.11.2
+  - pyyaml              # 6.0.3
+  - jupyterlab          # 4.6.6
+  - ipykernel           # 7.4.0
+  - nbformat            # 5.11.1
+  - nbclient            # 0.11.0

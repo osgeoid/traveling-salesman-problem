@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 252" width="760" height="252" font-family="Verdana, DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="10" y="8" width="340" height="236" rx="12" fill="#F6F8F8"/>
+<path d="M85,60 C25,70 25,180 85,190" fill="none" stroke="#9AA8AA" stroke-width="3" stroke-dasharray="3 8"/>
+<path d="M275,190 C335,180 335,70 275,60" fill="none" stroke="#9AA8AA" stroke-width="3" stroke-dasharray="3 8"/>
+<polyline points="85,60 275,190" fill="none" stroke="#B5473A" stroke-width="5" />
+<polyline points="275,60 85,190" fill="none" stroke="#B5473A" stroke-width="5" />
+<circle cx="180" cy="125" r="15" fill="none" stroke="#B5473A" stroke-width="3"/>
+<circle cx="85" cy="60" r="16" fill="#003A40" stroke="white" stroke-width="2"/><text x="85" y="65.76" fill="white" font-size="16" font-weight="bold" text-anchor="middle">A</text>
+<circle cx="275" cy="190" r="16" fill="#003A40" stroke="white" stroke-width="2"/><text x="275" y="195.76" fill="white" font-size="16" font-weight="bold" text-anchor="middle">B</text>
+<circle cx="275" cy="60" r="16" fill="#003A40" stroke="white" stroke-width="2"/><text x="275" y="65.76" fill="white" font-size="16" font-weight="bold" text-anchor="middle">C</text>
+<circle cx="85" cy="190" r="16" fill="#003A40" stroke="white" stroke-width="2"/><text x="85" y="195.76" fill="white" font-size="16" font-weight="bold" text-anchor="middle">D</text>
+<rect x="410" y="8" width="340" height="236" rx="12" fill="#F6F8F8"/>
+<path d="M485,60 C425,70 425,180 485,190" fill="none" stroke="#9AA8AA" stroke-width="3" stroke-dasharray="3 8"/>
+<path d="M675,190 C735,180 735,70 675,60" fill="none" stroke="#9AA8AA" stroke-width="3" stroke-dasharray="3 8"/>
+<polyline points="485,60 675,190" fill="none" stroke="#DDE3E4" stroke-width="3" stroke-dasharray="2 8" />
+<polyline points="675,60 485,190" fill="none" stroke="#DDE3E4" stroke-width="3" stroke-dasharray="2 8" />
+<polyline points="485,60 675,60" fill="none" stroke="#3E9A4B" stroke-width="5" />
+<polyline points="675,190 485,190" fill="none" stroke="#3E9A4B" stroke-width="5" />
+<circle cx="485" cy="60" r="16" fill="#003A40" stroke="white" stroke-width="2"/><text x="485" y="65.76" fill="white" font-size="16" font-weight="bold" text-anchor="middle">A</text>
+<circle cx="675" cy="190" r="16" fill="#003A40" stroke="white" stroke-width="2"/><text x="675" y="195.76" fill="white" font-size="16" font-weight="bold" text-anchor="middle">B</text>
+<circle cx="675" cy="60" r="16" fill="#003A40" stroke="white" stroke-width="2"/><text x="675" y="65.76" fill="white" font-size="16" font-weight="bold" text-anchor="middle">C</text>
+<circle cx="485" cy="190" r="16" fill="#003A40" stroke="white" stroke-width="2"/><text x="485" y="195.76" fill="white" font-size="16" font-weight="bold" text-anchor="middle">D</text>
+<polyline points="356,126 389,126" fill="none" stroke="#003A40" stroke-width="4" /><polygon points="402.0,126.0 389.0,134.1 389.0,117.9" fill="#003A40"/>
+</svg>

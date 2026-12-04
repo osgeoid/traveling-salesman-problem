@@ -1,0 +1,12 @@
+# Settings every chapter reads (Chapter 1, section 1). Change them to match your machine.
+# No password here: PostgreSQL's client library reads it from your password file (Chapter 1, section 1).
+
+database:
+  host: localhost
+  port: 5432          # the port you chose in the PostgreSQL installer
+  user: postgres
+  dbname: tsp         # created in Chapter 1
+
+grass:
+  command: grass            # the command that starts GRASS, or its full path
+  projects: ~/grassdata     # folder for GRASS projects (Chapter 3); it is created if needed

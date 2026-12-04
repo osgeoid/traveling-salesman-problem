@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 764 260" width="764" height="260" font-family="Verdana, DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="10" y="8" width="240" height="244" rx="12" fill="#F6F8F8"/>
+<polygon points="56,66 108,48 98,108" fill="none" stroke="#C98A1B" stroke-width="4" />
+<path d="M198,64 Q231.0,84.0 216,120" fill="none" stroke="#C98A1B" stroke-width="4"/>
+<path d="M198,64 Q183.0,100.0 216,120" fill="none" stroke="#C98A1B" stroke-width="4"/>
+<polygon points="74,182 128,210 186,188" fill="none" stroke="#C98A1B" stroke-width="4" />
+<circle cx="56" cy="66" r="11" fill="#3E9A4B" stroke="white" stroke-width="2"/>
+<circle cx="108" cy="48" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="98" cy="108" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="198" cy="64" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="216" cy="120" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="74" cy="182" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="128" cy="210" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="186" cy="188" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<rect x="262" y="8" width="240" height="244" rx="12" fill="#F6F8F8"/>
+<ellipse cx="381" cy="196" rx="92" ry="40" fill="none" stroke="#B5473A" stroke-width="2.5" stroke-dasharray="7 7"/>
+<polygon points="308,66 360,48 350,108" fill="none" stroke="#DDE3E4" stroke-width="4" />
+<path d="M450,64 Q483.0,84.0 468,120" fill="none" stroke="#DDE3E4" stroke-width="4"/>
+<path d="M450,64 Q435.0,100.0 468,120" fill="none" stroke="#DDE3E4" stroke-width="4"/>
+<polygon points="326,182 380,210 438,188" fill="none" stroke="#C98A1B" stroke-width="4" />
+<polyline points="446,176 456.737,152.63" fill="none" stroke="#3E9A4B" stroke-width="5" /><polygon points="463.0,139.0 465.2,156.5 448.3,148.7" fill="#3E9A4B"/>
+<circle cx="308" cy="66" r="11" fill="#3E9A4B" stroke="white" stroke-width="2"/>
+<circle cx="360" cy="48" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="350" cy="108" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="450" cy="64" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="468" cy="120" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="326" cy="182" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="380" cy="210" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="438" cy="188" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<rect x="514" y="8" width="240" height="244" rx="12" fill="#F6F8F8"/>
+<polyline points="560,66 612,48" fill="none" stroke="#3E9A4B" stroke-width="4" /><polyline points="590.68,55.38 579.86,59.1253" fill="none" stroke="#3E9A4B" stroke-width="4" /><polygon points="591.2,55.2 582.3,66.2 577.4,52.1" fill="#3E9A4B"/>
+<polyline points="612,48 702,64" fill="none" stroke="#3E9A4B" stroke-width="4" /><polyline points="665.1,57.44 654.185,55.4996" fill="none" stroke="#3E9A4B" stroke-width="4" /><polygon points="666.0,57.6 652.9,62.8 655.5,48.2" fill="#3E9A4B"/>
+<polyline points="702,64 720,120" fill="none" stroke="#3E9A4B" stroke-width="4" /><polyline points="712.62,97.04 709.128,86.1757" fill="none" stroke="#3E9A4B" stroke-width="4" /><polygon points="712.8,97.6 702.0,88.5 716.2,83.9" fill="#3E9A4B"/>
+<polyline points="720,120 690,188" fill="none" stroke="#3E9A4B" stroke-width="4" /><polyline points="702.3,160.12 706.844,149.821" fill="none" stroke="#3E9A4B" stroke-width="4" /><polygon points="702.0,160.8 700.0,146.8 713.7,152.8" fill="#3E9A4B"/>
+<polyline points="690,188 632,210" fill="none" stroke="#3E9A4B" stroke-width="4" /><polyline points="655.78,200.98 666.42,196.944" fill="none" stroke="#3E9A4B" stroke-width="4" /><polygon points="655.2,201.2 663.8,190.0 669.1,203.9" fill="#3E9A4B"/>
+<polyline points="632,210 578,182" fill="none" stroke="#3E9A4B" stroke-width="4" /><polyline points="600.14,193.48 610.253,198.724" fill="none" stroke="#3E9A4B" stroke-width="4" /><polygon points="599.6,193.2 613.7,192.1 606.8,205.3" fill="#3E9A4B"/>
+<polyline points="578,182 602,108" fill="none" stroke="#3E9A4B" stroke-width="4" /><polyline points="592.16,138.34 588.698,149.015" fill="none" stroke="#3E9A4B" stroke-width="4" /><polygon points="592.4,137.6 595.8,151.3 581.6,146.7" fill="#3E9A4B"/>
+<polyline points="602,108 560,66" fill="none" stroke="#3E9A4B" stroke-width="4" /><polyline points="577.22,83.22 585.285,91.2853" fill="none" stroke="#3E9A4B" stroke-width="4" /><polygon points="576.8,82.8 590.5,86.0 580.0,96.5" fill="#3E9A4B"/>
+<circle cx="560" cy="66" r="11" fill="#3E9A4B" stroke="white" stroke-width="2"/>
+<circle cx="612" cy="48" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="602" cy="108" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="702" cy="64" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="720" cy="120" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="578" cy="182" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="632" cy="210" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+<circle cx="690" cy="188" r="11" fill="#003A40" stroke="white" stroke-width="2"/>
+</svg>

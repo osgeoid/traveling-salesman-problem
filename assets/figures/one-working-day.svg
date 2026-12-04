@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 264" width="760" height="264" font-family="Verdana, DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<rect x="0" y="0" width="760" height="260" rx="12" fill="#F6F8F8"/>
+<path d="M30,112 H730" stroke="#DDE3E4" stroke-width="18"/>
+<polyline points="34,112 728,112" fill="none" stroke="white" stroke-width="2.5" stroke-dasharray="9 10" />
+<g transform="translate(190 98) scale(1)"><rect x="-26" y="-32" width="52" height="32" fill="white" stroke="#003A40" stroke-width="2"/><polygon points="-32,-32 0,-52 32,-32" fill="#8A9FA2" stroke="#003A40" stroke-width="2"/><rect x="-19" y="-18" width="11" height="18" fill="#DDE3E4"/><path d="M9,-27 v18 M0,-18 h18" stroke="#3E9A4B" stroke-width="6" stroke-linecap="butt"/></g>
+<g transform="translate(318 98) scale(1)"><rect x="-26" y="-32" width="52" height="32" fill="white" stroke="#003A40" stroke-width="2"/><polygon points="-32,-32 0,-52 32,-32" fill="#B5736A" stroke="#003A40" stroke-width="2"/><rect x="-19" y="-18" width="11" height="18" fill="#DDE3E4"/><path d="M9,-27 v18 M0,-18 h18" stroke="#3E9A4B" stroke-width="6" stroke-linecap="butt"/></g>
+<g transform="translate(446 98) scale(1)"><rect x="-26" y="-32" width="52" height="32" fill="white" stroke="#003A40" stroke-width="2"/><polygon points="-32,-32 0,-52 32,-32" fill="#8A9FA2" stroke="#003A40" stroke-width="2"/><rect x="-19" y="-18" width="11" height="18" fill="#DDE3E4"/><path d="M9,-27 v18 M0,-18 h18" stroke="#3E9A4B" stroke-width="6" stroke-linecap="butt"/></g>
+<g transform="translate(574 98) scale(1)"><rect x="-26" y="-32" width="52" height="32" fill="white" stroke="#003A40" stroke-width="2"/><polygon points="-32,-32 0,-52 32,-32" fill="#B5736A" stroke="#003A40" stroke-width="2"/><rect x="-19" y="-18" width="11" height="18" fill="#DDE3E4"/><path d="M9,-27 v18 M0,-18 h18" stroke="#3E9A4B" stroke-width="6" stroke-linecap="butt"/></g>
+<g transform="translate(694 98) scale(1)"><rect x="-26" y="-32" width="52" height="32" fill="white" stroke="#003A40" stroke-width="2"/><polygon points="-32,-32 0,-52 32,-32" fill="#8A9FA2" stroke="#003A40" stroke-width="2"/><rect x="-19" y="-18" width="11" height="18" fill="#DDE3E4"/><path d="M9,-27 v18 M0,-18 h18" stroke="#3E9A4B" stroke-width="6" stroke-linecap="butt"/></g>
+<path d="M128,98 v-15.400000000000002" stroke="#7A6A55" stroke-width="3.3000000000000003"/><circle cx="128" cy="71.6" r="14.3" fill="#5FA96B"/>
+<path d="M254,98 v-12.6" stroke="#7A6A55" stroke-width="2.7"/><circle cx="254" cy="76.4" r="11.700000000000001" fill="#5FA96B"/>
+<path d="M384,98 v-15.400000000000002" stroke="#7A6A55" stroke-width="3.3000000000000003"/><circle cx="384" cy="71.6" r="14.3" fill="#5FA96B"/>
+<path d="M512,98 v-12.6" stroke="#7A6A55" stroke-width="2.7"/><circle cx="512" cy="76.4" r="11.700000000000001" fill="#5FA96B"/>
+<path d="M636,98 v-15.400000000000002" stroke="#7A6A55" stroke-width="3.3000000000000003"/><circle cx="636" cy="71.6" r="14.3" fill="#5FA96B"/>
+<g transform="translate(74 118) scale(1.15)"><path d="M-34,-8 v-26 a4,4 0 0 1 4,-4 h38 l16,15 l9,3 v12 z" fill="#3E9A4B" stroke="#003A40" stroke-width="2"/><path d="M10,-33 l11,11 h-11 z" fill="white"/><path d="M-20,-27 v-4 h10 v4" fill="none" stroke="white" stroke-width="2.6"/><rect x="-26" y="-27" width="22" height="12" rx="1.5" fill="white"/><circle cx="-18" cy="-7" r="7" fill="#003A40" stroke="white" stroke-width="2"/><circle cx="19" cy="-7" r="7" fill="#003A40" stroke="white" stroke-width="2"/></g>
+<rect x="60" y="172" width="28.5" height="34" fill="#003A40"/>
+<rect x="90" y="172" width="60.5" height="34" fill="#3E9A4B"/>
+<rect x="152" y="172" width="40.5" height="34" fill="#003A40"/>
+<rect x="194" y="172" width="60.5" height="34" fill="#3E9A4B"/>
+<rect x="256" y="172" width="24.5" height="34" fill="#003A40"/>
+<rect x="282" y="172" width="60.5" height="34" fill="#3E9A4B"/>
+<rect x="344" y="172" width="68.5" height="34" fill="#F6E3B5"/>
+<g transform="translate(379 190) scale(0.72)" fill="none" stroke="#003A40" stroke-width="2.4"><path d="M9,-5 c9,-2 9,11 -1,9"/><path d="M-11,-7 h21 v7 c0,8 -4,11 -8,11 h-5 c-5,0 -8,-4 -8,-11 z" fill="white"/><path d="M-14,15 h27"/></g>
+<rect x="414" y="172" width="48.5" height="34" fill="#003A40"/>
+<rect x="464" y="172" width="60.5" height="34" fill="#3E9A4B"/>
+<rect x="526" y="172" width="34.5" height="34" fill="#003A40"/>
+<rect x="562" y="172" width="60.5" height="34" fill="#3E9A4B"/>
+<rect x="624" y="172" width="28" height="34" fill="#003A40"/><rect x="652" y="172" width="34" height="34" fill="#B5473A"/>
+<polyline points="652,158 652,222" fill="none" stroke="#003A40" stroke-width="2.5" stroke-dasharray="6 6" />
+<circle cx="60" cy="232" r="19" fill="white" stroke="#003A40" stroke-width="3"/><polyline points="60,232 53.2825,238.718" fill="none" stroke="#003A40" stroke-width="3" /><polyline points="60,232 60,246.06" fill="none" stroke="#003A40" stroke-width="2.2" />
+<circle cx="652" cy="238" r="19" fill="white" stroke="#003A40" stroke-width="3"/><polyline points="652,238 660.227,242.75" fill="none" stroke="#003A40" stroke-width="3" /><polyline points="652,238 652,223.94" fill="none" stroke="#003A40" stroke-width="2.2" />
+</svg>

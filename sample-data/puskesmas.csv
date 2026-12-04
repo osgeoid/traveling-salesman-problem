@@ -1,0 +1,49 @@
+osm_id,name,amenity,edited,lon,lat
+node/10006417945,Puskesmas Melong Asih,clinic,2022-09-12,107.563141,-6.923909
+node/13049492463,Puskesmas Pasirkaliki,clinic,2025-08-05,107.597684,-6.900578
+node/1381753576,Puskesmas Dago,hospital,2018-07-30,107.618575,-6.875974
+node/1388222204,Puskesmas Cikutra Lama,hospital,2011-08-06,107.627240,-6.891327
+node/14203729344,Puskesmas Cinambo,clinic,2026-09-21,107.691858,-6.940510
+node/1919646276,Puskesmas Pasundan,hospital,2016-09-14,107.608953,-6.927360
+node/2016370359,Puskesmas Sarijadi,disused,2022-02-16,107.577407,-6.875551
+node/2134510103,Puskesmas Astana Anyar,clinic,2024-02-17,107.600482,-6.929307
+node/3062139312,Puskesmas,hospital,2014-09-05,107.607215,-6.897064
+node/3834119157,Puskesmas Bojongsoang,clinic,2019-09-06,107.635417,-6.969436
+node/4327896045,Puskesmas Garuda,hospital,2025-10-26,107.577378,-6.911390
+node/5332573977,Puskesmas Sukajadi,hospital,2018-01-11,107.594382,-6.892227
+node/5455661339,Puskesmas Karang Setra,hospital,2018-03-05,107.591158,-6.877393
+node/6087156117,Puskesmas Cimahi Tengah,hospital,2018-11-24,107.542057,-6.872338
+node/6141666686,Puskesmas Sekeloa,clinic,2026-06-30,107.616841,-6.889676
+node/7516693670,Puskesmas Pasirkaliki,,2020-05-14,107.569982,-6.888490
+node/9803296366,UPT Puskesmas Cipamokolan,clinic,2024-03-14,107.676364,-6.947028
+node/9807996981,Puskesmas Pagarsih,clinic,2022-06-10,107.593074,-6.922749
+node/9817166577,Puskesmas Arcamanik,clinic,2022-06-14,107.678684,-6.914547
+node/9817170890,Puskesmas Cibeureum,clinic,2022-06-14,107.562561,-6.900583
+node/9817210093,Puskesmas Padasuka,clinic,2022-06-14,107.527999,-6.873615
+way/1081666064,Puskesmas Cimahi Utara,clinic,2026-05-12,107.556567,-6.874188
+way/1462081925,Puskesmas Panyileukan,clinic,2025-12-27,107.714555,-6.939519
+way/1467745409,Puskesmas Balai Kota Bandung,clinic,2026-01-17,107.610264,-6.912289
+way/1547319918,Puskesmas Ahmad Yani,clinic,2026-08-04,107.634438,-6.914565
+way/155091969,Puskesmas Sukasari,hospital,2012-03-15,107.582344,-6.868203
+way/183123239,Puskesmas Lembang,clinic,2019-09-05,107.621800,-6.817031
+way/304178727,Puskesmas,clinic,2023-09-10,107.663486,-6.913405
+way/381031831,Puskesmas Cigugur Tengah,clinic,2022-06-13,107.548307,-6.887314
+way/513439028,Puskesmas Talaga Bodas,clinic,2026-01-07,107.622560,-6.928231
+way/513891367,Puskesmas Ibrahim Adjie Bandung,hospital,2022-06-13,107.643859,-6.918932
+way/515890184,UPTD Puskesmas Ledeng,clinic,2024-03-08,107.594627,-6.858147
+way/520029160,Puskesmas Cipaku,clinic,2023-12-14,107.600506,-6.862346
+way/530966011,Puskesmas Griya Antapani,hospital,2023-09-10,107.660514,-6.916658
+way/551629721,Puskesmas Salam,clinic,2018-01-08,107.629981,-6.909908
+way/632680662,Puskesmas Cijagra Baru,hospital,2022-06-09,107.626591,-6.945430
+way/633172710,Puskesmas Kopo,clinic,2022-06-10,107.589249,-6.946506
+way/633533539,Puskesmas Gumuruh,hospital,2022-06-08,107.635832,-6.932308
+way/634501013,Puskesmas Cijerah,clinic,2022-06-10,107.566683,-6.921551
+way/635544838,Puskesmas Cibodas,clinic,2018-10-18,107.686910,-6.825136
+way/635914300,Puskesmas Citarip,clinic,2022-06-14,107.588387,-6.938327
+way/638310877,Puskesmas Ujungberung Indah,hospital,2022-06-13,107.699057,-6.911543
+way/638394868,Puskesmas Sukawarna,clinic,2022-06-14,107.579332,-6.885762
+way/640438521,Puskesmas Padasuka,clinic,2022-06-10,107.653216,-6.903072
+way/640452468,UPTD Puskesmas Babakan Surabaya,,2025-10-04,107.647749,-6.917494
+way/787588317,Puskesmas Cipageran,hospital,2023-02-21,107.538746,-6.855175
+way/856605945,Puskesmas Cangkuang,clinic,2022-06-14,107.590488,-6.972918
+way/899858953,Puskesmas Dago,,2021-01-25,107.618651,-6.876006

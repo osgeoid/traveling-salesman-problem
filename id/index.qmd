@@ -1,0 +1,115 @@
+---
+title: "Traveling Salesman Problem"
+description: "Menyelesaikan rute keliling Bandung dengan SQL, pgRouting, dan GRASS, lalu mengukur seberapa baik setiap jawabannya."
+toc: false
+---
+
+# Traveling Salesman Problem
+
+![](../assets/figures/coffee-round.svg){fig-alt="Gambar sepeda motor yang berkeliling melewati tujuh kafe, dengan rumah dan pohon di sepanjang jalan dan pegunungan di belakangnya." width="100%"}
+
+Lima belas kafe di Bandung, satu putaran: dalam urutan apa Anda mengunjunginya? Inilah *Traveling
+Salesman Problem*. Banyak perangkat lunak dapat memberi jawaban. Tutorial ini juga mengajukan pertanyaan
+berikutnya: **seberapa baik jawaban itu?**
+
+Anda menemukan putaran terbaik eksak dengan satu kueri SQL di PostgreSQL dan PostGIS, lalu menyelesaikan rute yang sama di jalan
+sebenarnya dengan pgRouting dan GRASS, dan menilai setiap hasil terhadap jawaban eksak itu. Bab terakhir memakai
+langkah yang sama untuk satu hari kerja: seorang teknisi yang mengunjungi dua puluh puskesmas.
+
+**Untuk siapa.** Pembaca yang mengenal SQL atau Python dan pernah memakai GIS. Pengalaman dengan analisis rute atau
+optimisasi tidak diperlukan.
+
+## Cakupan dan batasan tutorial ini
+
+Ini adalah tutorial tentang memecahkan teka-teki rute dengan perangkat lunak geospasial bebas dan sumber terbuka, dan
+tentang mengukur jawabannya. Ini bukan perencana rute, dan rutenya bukan saran perjalanan.
+
+- **Waktu tempuhnya bertumpu pada kecepatan yang diasumsikan**, satu untuk setiap kelas jalan, tanpa kemacetan. Gunakan
+  untuk membandingkan rute, bukan untuk memperkirakan jam tiba. Bab 5 menguji apa yang terjadi jika kecepatannya salah.
+- **Perhentiannya hanya contoh.** Kelima belas kafe bukan peringkat, dan tidak diperiksa apakah masih buka saat
+  ini. Daftar puskesmasnya tidak lengkap dan bukan daftar resmi.
+- **Satu kendaraan, satu rute.** Beberapa kendaraan, muatan, dan janji pada jam tertentu termasuk keluarga persoalan yang
+  lebih besar, *vehicle routing*, yang tidak dibahas di sini.
+- **Papan skornya berlaku untuk kumpulan perhentian ini** di jalan-jalan Bandung. Kota lain dan daftar yang lebih panjang
+  dapat memberi urutan yang berbeda. Yang dapat Anda bawa adalah cara membandingkannya.
+
+**PostGIS dan GRASS sebagai inti, bukan satu-satunya.** Setiap program memiliki bagiannya sendiri:
+
+| Perangkat lunak | Perannya di sini |
+|------|------------------|
+| PostgreSQL | menemukan putaran terbaik eksak dengan kueri rekursif, dan menyimpan semua tabel |
+| PostGIS | mengukur jarak, memotong jalan menjadi jaringan, menggambar rute, menemukan putaran yang memotong dirinya sendiri |
+| pgRouting | menghitung biaya dan rute di jalan, dan menyelesaikan rute dengan `pgr_TSP` |
+| GRASS | menyelesaikan rute yang sama pada jaringan vektor dengan `v.net.salesman` |
+| HiGHS, melalui SciPy | menyelesaikan rute yang lebih panjang secara eksak, dan memilih perhentian yang ditunda ke hari lain |
+| Python | mengirim kueri, mengerjakan bagian yang membutuhkan NumPy atau pandas, serta menggambar peta dan grafik dengan Matplotlib |
+
+## Alur kerja
+
+Setiap panah memuat nomor bab yang mengerjakan langkah tersebut.
+
+```{mermaid}
+%%{init: {"theme": "neutral"}}%%
+flowchart TB
+  C["Kafe<br/>OpenStreetMap"] -->|Bab 1| S["Putaran eksak<br/>satu kueri SQL"]
+  O["Jalan<br/>OpenStreetMap"] -->|Bab 2| N["Jaringan jalan<br/>dengan aturan satu arah"]
+  C -->|Bab 2| M["Matriks biaya<br/>jarak dan waktu"]
+  N -->|Bab 2| M
+  M -->|Bab 2| P["Rute jalan<br/>kueri eksak dan pgr_TSP"]
+  N -->|Bab 3| G["Rute jalan<br/>v.net.salesman"]
+  S -->|Bab 4| B["Papan skor"]
+  P -->|Bab 4| B
+  G -->|Bab 4| B
+  H["Puskesmas<br/>healthsites.io"] -->|Bab 5| D["Rencana harian<br/>HiGHS"]
+  N -->|Bab 5| D
+```
+
+## Bab
+
+{{< include _chapters.md >}}
+
+Setiap bab dibuka dengan "Sekilas": apa yang dibangunnya, apa yang dibutuhkannya dari bab-bab sebelumnya, dan berapa
+lama waktu yang diperlukan saat diuji.
+
+## Sebelum mulai
+
+- **Perangkat lunak:** semuanya bebas dan sumber terbuka. PostgreSQL dengan PostGIS dan pgRouting dipasang terpisah, seperti
+  dijelaskan di [Bab 1](01-exact-in-sql.ipynb). GRASS dan paket-paket Python tersedia melalui environment dalam
+  [`environment.yml`](https://github.com/osgeoid/traveling-salesman-problem/blob/main/environment.yml). Koneksi basis data dan folder GRASS diatur dalam
+  [`config.yml`](https://github.com/osgeoid/traveling-salesman-problem/blob/main/config.yml).
+- **Diuji pada:** Windows 11 dengan PostgreSQL 18, PostGIS 3.7, pgRouting 4.0, dan GRASS 8.5 (ledger L31). Bab-babnya belum
+  dijalankan di Linux atau macOS. Di Windows, satu bagian Bab 3 membutuhkan rilis GRASS yang lebih baru daripada 8.5.0; bab
+  itu menjelaskan apa yang dapat dilakukan sampai rilis itu tersedia.
+- **Data:** semua file ada di repositori, jadi tidak ada yang perlu diunduh selama Anda bekerja. Jalan dan kafe berasal dari
+  [OpenStreetMap](https://www.openstreetmap.org/copyright), fasilitas kesehatan dari [healthsites.io](https://healthsites.io/),
+  dan batas kecamatan dari Badan Informasi Geospasial (BIG),
+  yang menyediakannya [untuk diunduh](https://s.id/Fe6tI) bagi seluruh Indonesia; portalnya adalah [Ina-Geoportal](https://tanahair.indonesia.go.id/portal-web/).
+  [`sample-data/README.md`](https://github.com/osgeoid/traveling-salesman-problem/blob/main/sample-data/README.md) menjelaskan setiap file.
+- **Ruang dan waktu:** basis data tutorial tumbuh hingga sekitar 150 MB, dan kelima bab berjalan dalam sekitar enam menit
+  seluruhnya di komputer penulis (ledger L31).
+- **Notebook:** setiap bab ditampilkan bersama keluaran dari eksekusi penulis. Tautan "Lihat sumber" di setiap
+  halaman membukanya di GitHub, tempat Anda dapat mengunduh dan menjalankannya sendiri. Setiap bab diakhiri dengan
+  checkpoint yang berhenti dengan pesan kesalahan jika hasilnya tidak sesuai dengan yang diharapkan.
+
+## Asal angka-angka
+
+Setiap angka dalam bab berasal dari sel keluaran di bab yang sama atau dari satu baris di
+[halaman sumber](sources.qmd), yang menyebutkan bagaimana angka itu diukur atau dari mana dibaca.
+
+## English
+
+Seluruh seri juga tersedia dalam [bahasa Inggris](../en/index.qmd).
+
+## Repositori
+
+Kode sumber, isu, dan riwayat: [github.com/osgeoid/traveling-salesman-problem](https://github.com/osgeoid/traveling-salesman-problem).
+Koreksi, bab baru, dan terjemahan sangat diterima: lihat [cara berkontribusi](https://github.com/osgeoid/traveling-salesman-problem/blob/main/CONTRIBUTING.id.md).
+Pengelola: Benny Istanto. Bagian dari tutorial [OSGeo Indonesia](https://osgeo.id/).
+
+## Lisensi dan sitasi
+
+Kode berlisensi [Mozilla Public License 2.0](https://github.com/osgeoid/traveling-salesman-problem/blob/main/LICENSE), teks dan gambar
+berlisensi [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Data mengikuti ketentuannya masing-masing: kafe, jalan, dan
+puskesmas © kontributor OpenStreetMap di bawah [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/),
+sedangkan batas kecamatan adalah data publik dari BIG. Untuk mengutip tutorial ini, gunakan
+[file sitasi](https://github.com/osgeoid/traveling-salesman-problem/blob/main/CITATION.cff) di repositori.
