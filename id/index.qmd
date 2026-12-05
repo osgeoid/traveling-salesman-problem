@@ -51,17 +51,19 @@ Setiap panah memuat nomor bab yang mengerjakan langkah tersebut.
 ```{mermaid}
 %%{init: {"theme": "neutral"}}%%
 flowchart TB
-  C["Kafe<br/>OpenStreetMap"] -->|Bab 1| S["Putaran eksak<br/>satu kueri SQL"]
+  C["Kafe<br/>OpenStreetMap"] -->|Bab 1| S["Putaran garis lurus<br/>satu kueri SQL"]
   O["Jalan<br/>OpenStreetMap"] -->|Bab 2| N["Jaringan jalan<br/>dengan aturan satu arah"]
-  C -->|Bab 2| M["Matriks biaya<br/>jarak dan waktu"]
-  N -->|Bab 2| M
+  C -->|Bab 2, 4| T["Perhentian di jaringan<br/>persimpangan terdekat"]
+  N -->|Bab 2, 4, 5| T
+  H["Puskesmas<br/>healthsites.io"] -->|Bab 5| T
+  T -->|Bab 3| G["Rute jalan<br/>v.net.salesman"]
+  T -->|Bab 2, 4, 5| M["Matriks biaya<br/>jarak dan waktu"]
   M -->|Bab 2| P["Rute jalan<br/>kueri eksak dan pgr_TSP"]
-  N -->|Bab 3| G["Rute jalan<br/>v.net.salesman"]
-  S -->|Bab 4| B["Papan skor"]
-  P -->|Bab 4| B
+  M -->|Bab 5| D["Rencana harian<br/>HiGHS"]
+  S -->|Bab 4| B["Papan skor<br/>200 kumpulan kafe acak"]
   G -->|Bab 4| B
-  H["Puskesmas<br/>healthsites.io"] -->|Bab 5| D["Rencana harian<br/>HiGHS"]
-  N -->|Bab 5| D
+  P -->|Bab 4| B
+  M -->|Bab 4| B
 ```
 
 ## Bab

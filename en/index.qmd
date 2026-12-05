@@ -51,17 +51,19 @@ Each arrow carries the chapter that does that step.
 ```{mermaid}
 %%{init: {"theme": "neutral"}}%%
 flowchart TB
-  C["Cafes<br/>OpenStreetMap"] -->|Ch 1| S["Exact loop<br/>one SQL query"]
+  C["Cafes<br/>OpenStreetMap"] -->|Ch 1| S["Straight-line loop<br/>one SQL query"]
   O["Streets<br/>OpenStreetMap"] -->|Ch 2| N["Street network<br/>with one-way rules"]
-  C -->|Ch 2| M["Cost matrix<br/>distance and time"]
-  N -->|Ch 2| M
+  C -->|Ch 2, 4| T["Stops on the network<br/>at the nearest junction"]
+  N -->|Ch 2, 4, 5| T
+  H["Puskesmas<br/>healthsites.io"] -->|Ch 5| T
+  T -->|Ch 3| G["Road tours<br/>v.net.salesman"]
+  T -->|Ch 2, 4, 5| M["Cost matrix<br/>distance and time"]
   M -->|Ch 2| P["Road tours<br/>exact query and pgr_TSP"]
-  N -->|Ch 3| G["Road tour<br/>v.net.salesman"]
-  S -->|Ch 4| B["Scoreboard"]
-  P -->|Ch 4| B
+  M -->|Ch 5| D["Day plan<br/>HiGHS"]
+  S -->|Ch 4| B["Scoreboard<br/>200 random sets of cafes"]
   G -->|Ch 4| B
-  H["Puskesmas<br/>healthsites.io"] -->|Ch 5| D["Day plan<br/>HiGHS"]
-  N -->|Ch 5| D
+  P -->|Ch 4| B
+  M -->|Ch 4| B
 ```
 
 ## Chapters
